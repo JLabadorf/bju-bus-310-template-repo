@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "rideshare": {
+      "type": "stdio",
+      "command": "COMMAND-FROM-INSTRUCTOR",
+      "args": ["ARGS-FROM-INSTRUCTOR"]
+    }
+  }
+}
