@@ -1,5 +1,7 @@
 # BUS 310 RideShare Final Project
 
+**Author:** James Labadorf
+
 **Business question:** [Replace with your one business question]  
 **Segment:** [Replace with your exact segment definition]  
 **Live dashboard:** [Add your `streamlit.app` link here]
